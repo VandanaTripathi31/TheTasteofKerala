@@ -1,16 +1,22 @@
-# React + Vite
+# The Taste of Kerala - Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React 19 + Vite + Tailwind CSS 4 + React Router + Framer Motion + Lucide.
 
-Currently, two official plugins are available:
+```bash
+npm install
+npm run dev      # http://localhost:5173
+npm run build
+npm run lint
+```
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Structure
+- `src/data/` - menu (transcribed from the printed menu), restaurant info, offers, gallery, photo registry and credits
+- `src/services/` - async service layer; swap the bodies for REST calls when the Express/MongoDB backend exists
+- `src/context/CartContext.jsx` - cart (localStorage), order type, customer details
+- `src/components/`, `src/pages/`, `src/layouts/` - UI
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Content rules
+- Menu names and prices are exactly as printed; `APS` items show **Ask for Price**.
+- WhatsApp number: `src/data/restaurant.js` (`whatsapp`). The menu lists three phone numbers without saying which is on WhatsApp; the first is used.
+- Offers and testimonials are **demo content** and labelled as such.
+- Photos are representative Creative Commons images from Wikimedia Commons (`src/assets/photos`); attribution is on `/credits`. Replace any file with the restaurant's own photo using the same filename.
